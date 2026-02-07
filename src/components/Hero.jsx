@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Download, Linkedin, Mail } from 'lucide-react';
+import { ArrowRight, Download, Linkedin, Mail, Github } from 'lucide-react';
 
 const Hero = ({ isDark }) => {
     return (
@@ -40,21 +40,41 @@ const Hero = ({ isDark }) => {
                         </a>
                         <a
                             href="https://drive.google.com/file/d/1aMkTPkPZWbmmk9O_2L6fLeH3eNBaMy71/view?usp=drivesdk"
-                            className={`px-8 py-3 rounded-full border-2 font-medium hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center gap-2 ${isDark
+                            className={`px-8 py-3 rounded-full border-2 font-medium hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center gap-2 ${
+                                isDark
                                     ? 'border-pink-500 text-pink-400 hover:bg-pink-500/10'
                                     : 'border-pink-500 text-pink-600 hover:bg-pink-50'
-                                }`}
+                            }`}
                         >
                             Resume <Download size={20} />
                         </a>
                     </div>
 
+                    {/* Social Icons */}
                     <div className="mt-12 flex justify-center md:justify-start gap-6">
-                        <a href="https://linkedin.com/in/khushi-bhatt-598333284" target="_blank" rel="noopener noreferrer" className={`transition-colors ${isDark ? 'text-gray-400 hover:text-pink-400' : 'text-gray-500 hover:text-pink-600'}`}>
+                        <a
+                            href="https://linkedin.com/in/khushi-bhatt-598333284"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`transition-colors ${isDark ? 'text-gray-400 hover:text-pink-400' : 'text-gray-500 hover:text-pink-600'}`}
+                        >
                             <Linkedin size={24} />
                         </a>
-                        <a href="mailto:bhattkhushi1807@gmail.com" className={`transition-colors ${isDark ? 'text-gray-400 hover:text-pink-400' : 'text-gray-500 hover:text-pink-600'}`}>
+
+                        <a
+                            href="mailto:bhattkhushi1807@gmail.com"
+                            className={`transition-colors ${isDark ? 'text-gray-400 hover:text-pink-400' : 'text-gray-500 hover:text-pink-600'}`}
+                        >
                             <Mail size={24} />
+                        </a>
+
+                        <a
+                            href="https://github.com/KhushiBhatt18"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className={`transition-colors ${isDark ? 'text-gray-400 hover:text-pink-400' : 'text-gray-500 hover:text-pink-600'}`}
+                        >
+                            <Github size={24} />
                         </a>
                     </div>
                 </motion.div>
@@ -69,7 +89,6 @@ const Hero = ({ isDark }) => {
                     <div className="relative w-72 h-72 md:w-96 md:h-96 mx-auto">
                         <div className={`absolute inset-0 rounded-full animate-pulse ${isDark ? 'bg-pink-500/20' : 'bg-pink-200'}`}></div>
                         <div className="absolute inset-4 rounded-full overflow-hidden border-4 border-white/50 shadow-2xl">
-                            {/* Profile image */}
                             <img
                                 src="/khushiProfile.png"
                                 alt="Khushi Bhatt"
@@ -77,7 +96,6 @@ const Hero = ({ isDark }) => {
                             />
                         </div>
 
-                        {/* Floating Elements */}
                         <motion.div
                             animate={{ y: [0, -20, 0] }}
                             transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
@@ -85,6 +103,7 @@ const Hero = ({ isDark }) => {
                         >
                             <span className="text-2xl">💻</span>
                         </motion.div>
+
                         <motion.div
                             animate={{ y: [0, 20, 0] }}
                             transition={{ repeat: Infinity, duration: 4, ease: "easeInOut", delay: 1 }}
@@ -94,6 +113,7 @@ const Hero = ({ isDark }) => {
                         </motion.div>
                     </div>
                 </motion.div>
+
             </div>
         </section>
     );

@@ -1,11 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Linkedin, MapPin, Phone, Send } from 'lucide-react';
+import { Mail, Linkedin, Github, MapPin, Phone, Send } from 'lucide-react';
 
 const Contact = ({ isDark }) => {
     return (
         <section id="contact" className={`py-20 ${isDark ? 'bg-gray-800' : 'bg-pink-50/30'}`}>
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                {/* Heading */}
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
@@ -23,6 +25,7 @@ const Contact = ({ isDark }) => {
                 </motion.div>
 
                 <div className="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+
                     {/* Contact Info */}
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
@@ -37,45 +40,87 @@ const Contact = ({ isDark }) => {
                             </h3>
 
                             <div className="space-y-6">
+
+                                {/* Email */}
                                 <a href="mailto:bhattkhushi1807@gmail.com" className="flex items-center gap-4 group">
                                     <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
                                         <Mail size={20} />
                                     </div>
                                     <div>
                                         <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>Email</p>
-                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>bhattkhushi1807@gmail.com</p>
+                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
+                                            bhattkhushi1807@gmail.com
+                                        </p>
                                     </div>
                                 </a>
 
+                                {/* Phone */}
                                 <a href="tel:9343902199" className="flex items-center gap-4 group">
                                     <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
                                         <Phone size={20} />
                                     </div>
                                     <div>
                                         <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>Phone</p>
-                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>+91 9343902199</p>
+                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
+                                            +91 9343902199
+                                        </p>
                                     </div>
                                 </a>
 
+                                {/* Location */}
                                 <div className="flex items-center gap-4 group">
                                     <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
                                         <MapPin size={20} />
                                     </div>
                                     <div>
                                         <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>Location</p>
-                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>Bhopal, Madhya Pradesh - 462042</p>
+                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
+                                            Bhopal, Madhya Pradesh - 462042
+                                        </p>
                                     </div>
                                 </div>
 
-                                <a href="https://linkedin.com/in/khushi-bhatt-598333284" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
-                                    <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
-                                        <Linkedin size={20} />
-                                    </div>
-                                    <div>
-                                        <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>LinkedIn</p>
-                                        <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>View Profile</p>
-                                    </div>
-                                </a>
+                                {/* LinkedIn + GitHub */}
+                                <div className="flex items-center gap-6">
+
+                                    {/* LinkedIn */}
+                                    <a
+                                        href="https://linkedin.com/in/khushi-bhatt-598333284"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="flex items-center gap-4 group"
+                                    >
+                                        <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
+                                            <Linkedin size={20} />
+                                        </div>
+                                        <div>
+                                            <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>LinkedIn</p>
+                                            <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
+                                                View Profile
+                                            </p>
+                                        </div>
+                                    </a>
+
+                                    {/* GitHub */}
+                                    <a
+                                        href="https://github.com/KhushiBhatt18"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="flex items-center gap-4 group"
+                                    >
+                                        <div className={`p-3 rounded-full ${isDark ? 'bg-gray-800 text-pink-400' : 'bg-pink-50 text-pink-600'} group-hover:bg-pink-500 group-hover:text-white transition-colors`}>
+                                            <Github size={20} />
+                                        </div>
+                                        <div>
+                                            <p className={`text-sm ${isDark ? 'text-gray-400' : 'text-gray-500'}`}>GitHub</p>
+                                            <p className={`font-medium ${isDark ? 'text-gray-200' : 'text-gray-800'}`}>
+                                                View Repos
+                                            </p>
+                                        </div>
+                                    </a>
+
+                                </div>
+
                             </div>
                         </div>
                     </motion.div>
@@ -89,53 +134,62 @@ const Contact = ({ isDark }) => {
                         className={`p-8 rounded-2xl ${isDark ? 'bg-gray-900' : 'bg-white'} shadow-lg`}
                     >
                         <form className="space-y-6">
+
                             <div>
                                 <label className={`block text-sm font-medium mb-2 ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
                                     Name
                                 </label>
                                 <input
                                     type="text"
-                                    className={`w-full px-4 py-3 rounded-lg outline-none transition-all ${isDark
+                                    placeholder="Your Name"
+                                    className={`w-full px-4 py-3 rounded-lg outline-none transition-all ${
+                                        isDark
                                             ? 'bg-gray-800 border-gray-700 text-white focus:border-pink-500'
                                             : 'bg-gray-50 border-gray-200 text-gray-900 focus:border-pink-500 focus:ring-2 focus:ring-pink-200'
-                                        }`}
-                                    placeholder="Your Name"
+                                    }`}
                                 />
                             </div>
+
                             <div>
                                 <label className={`block text-sm font-medium mb-2 ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
                                     Email
                                 </label>
                                 <input
                                     type="email"
-                                    className={`w-full px-4 py-3 rounded-lg outline-none transition-all ${isDark
+                                    placeholder="your@email.com"
+                                    className={`w-full px-4 py-3 rounded-lg outline-none transition-all ${
+                                        isDark
                                             ? 'bg-gray-800 border-gray-700 text-white focus:border-pink-500'
                                             : 'bg-gray-50 border-gray-200 text-gray-900 focus:border-pink-500 focus:ring-2 focus:ring-pink-200'
-                                        }`}
-                                    placeholder="your@email.com"
+                                    }`}
                                 />
                             </div>
+
                             <div>
                                 <label className={`block text-sm font-medium mb-2 ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
                                     Message
                                 </label>
                                 <textarea
                                     rows="4"
-                                    className={`w-full px-4 py-3 rounded-lg outline-none transition-all resize-none ${isDark
+                                    placeholder="Your message..."
+                                    className={`w-full px-4 py-3 rounded-lg outline-none resize-none transition-all ${
+                                        isDark
                                             ? 'bg-gray-800 border-gray-700 text-white focus:border-pink-500'
                                             : 'bg-gray-50 border-gray-200 text-gray-900 focus:border-pink-500 focus:ring-2 focus:ring-pink-200'
-                                        }`}
-                                    placeholder="Your message..."
+                                    }`}
                                 ></textarea>
                             </div>
+
                             <button
                                 type="submit"
                                 className="w-full py-3 px-6 rounded-lg bg-gradient-to-r from-pink-500 to-purple-600 text-white font-medium hover:shadow-lg hover:opacity-90 transition-all duration-300 flex items-center justify-center gap-2"
                             >
                                 Send Message <Send size={18} />
                             </button>
+
                         </form>
                     </motion.div>
+
                 </div>
             </div>
         </section>
